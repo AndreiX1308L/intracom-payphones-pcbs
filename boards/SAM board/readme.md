@@ -4,7 +4,7 @@ This is a overview of all the info about the SAM board found in the phone itself
 
 The SAM board (Security Access Module) is responsible for reading the cards and verifying them to ensure no fraudulent cards are used.
 
-The board is roughly 115mm in lenght and 105mm in width
+The board is roughly 115mm in length and 105mm in width
 
 ## Top side
 
