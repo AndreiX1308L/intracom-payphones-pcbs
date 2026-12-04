@@ -6,7 +6,7 @@ The purpose of this repository is to collect information about Intracom payphone
 
 ## Repository Structure
 
-- `boards/` - board layouts, components and other related info about the boards inside the phone.
+- `boards/` - documentation of the boards inside the phone (board layouts, components etc).
 - `documents/` - marketing materials, product brochures, and other documents related to Intracom payphones.
 - `documents/clippings/` - newspaper, website and magazine clippings about Intracom payphones.
 - `documents/marketing/` - marketing materials and product brochures for Intracom payphones.
