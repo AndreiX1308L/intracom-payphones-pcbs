@@ -4,7 +4,7 @@ This is a overview of all the info about the main board found in the phone itsel
 
 Both sides of the board are conformally coated. Under heat (soldering temperatures, so above 200°C) it behaves and smells like glue.
 
-The board has 4 layers:
+The board has 4 layers, ordered from top to bottom:
 1. Top layer
 2. Middle grounding layer
 3. Middle layer / Internal signal layer
