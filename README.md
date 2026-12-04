@@ -11,7 +11,7 @@ The purpose of this repository is to collect information about Intracom payphone
 - `documents/clippings/` - newspaper, website and magazine clippings about Intracom payphones.
 - `documents/marketing/` - marketing materials and product brochures for Intracom payphones.
 - `firmwares/` - firmware dumps from Intracom payphones, organized by version.
-- `pictures/` - photographs and scans and archived screenshots of the management systems.
+- `pictures/` - photographs and scans, including PCB images and archived screenshots of the management systems.
 - `reverse_engineering/docs/` - protocol and settings documentation derived from the firmware.
 - `tools/` - tools and scripts for analyzing Intracom payphone firmware and data.
 
