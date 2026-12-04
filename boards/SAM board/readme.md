@@ -6,8 +6,6 @@ The SAM board (Security Access Module) is responsible for reading the cards and 
 
 The board is roughly 115mm in height and 105mm in width
 
-**WARNING!** If you are thinking of cleaning the boards, avoid hard scrubbing with a hard bristle brush or similar. Isopropyl alcohol may also damage the coating This can damage the conformal coating 
-
 ## Top side
 
 The top side is where all the components are, this includes both active and passive components.
