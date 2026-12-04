@@ -4,6 +4,8 @@ This is a overview of all the info about the main board found in the phone itsel
 
 The main board is responsible with the majority of the functions of the phone. Apart from card reading and verification, which is done by the SAM board, the phone does all the rest of the processing (making and receiving calls, display output and keypad input handling etc.)
 
+The board is roughly 200mm in length and 122mm in width
+
 The board has 4 layers, ordered from top to bottom:
 1. Top layer
 2. Middle grounding layer
