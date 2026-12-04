@@ -45,4 +45,4 @@ The board features 2 ribbon connectors.
 2. The SAM board features a 90 degree plug for the card reader, it being a 2x5 female IDC connector 
 
 
-`more info will be added in the future`
+> more info will be added in the future
