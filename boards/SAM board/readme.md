@@ -38,9 +38,9 @@ The board features 2 ribbon connectors.
 1. SAM board <--> Main board
 2. SAM board <--> Card reader board
 
-The main board ribbon is soldered directly to the SAM board, the other end being a male 2x7 IDC connector
+The main board ribbon is soldered directly to the SAM board, the other end being a 2x7 male IDC connector
 
-The SAM board features a female plug for the card reader, it being a 2x5 IDC connector 
+The SAM board features a 90 degree plug for the card reader, it being a 2x5 female IDC connector 
 
 
 `more info will be added in the future`
