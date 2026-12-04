@@ -4,10 +4,6 @@ This is a overview of all the info about the main board found in the phone itsel
 
 The main board is responsible with the majority of the functions of the phone. Apart from card reading and verification, which is done by the SAM board, the phone does all the rest of the processing (making and receiving calls, display output and keypad input handling etc.)
 
-Both sides of the board are conformally coated. Under heat (soldering temperatures, so above 150-200 °C) it behaves and smells like glue.
-
-**WARNING!** If you are thinking of cleaning the boards, avoid hard scrubbing with a hard bristle brush or similar. Isopropyl alcohol may also damage the coating This can damage the conformal coating 
-
 The board has 4 layers, ordered from top to bottom:
 1. Top layer
 2. Middle grounding layer
@@ -61,5 +57,18 @@ The top side is where almost all the components are, this includes both active a
 
 Here we can only find passive components (capacitors and resistors).
 
+# Connectors
 
-More info will be added, like jumpers, connector pinouts
+The board features 2 ribbon connectors.
+
+1. Main board <--> SAM board
+2. Main board <--> Keypad board
+
+### The main board features 2 ribbon connectors, both are female.
+
+
+1. The connector for the SAM board is a 2x7 female IDC connector.
+2. The connector for the keypad board is a 2x13 female IDC connector
+
+
+> More info will be added, like jumpers, connector pinouts
