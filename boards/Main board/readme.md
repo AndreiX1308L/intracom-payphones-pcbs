@@ -27,7 +27,7 @@ The top side is where almost all the components are, this includes both active a
 #### EEPROMs:
 
  - U203: Atmel AT29C020, used for the phone firmware
- - U204: Atmel AT24C256, used for the phone settings
+ - U204: Atmel AT28C256, used for the phone settings
 
 ### Various other active components are also present on the board, many from Phillips (now Nexperia), such as:
 
