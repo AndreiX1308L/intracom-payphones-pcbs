@@ -14,9 +14,9 @@ The top side is where all the components are, this includes both active and pass
 
 The board features it's own microcontroller, PEROM and ram chips, listed below:
 
-U2: Atmel AT89LV51, 8-bit CMOS microcontroller
-U3: Atmel AT29LV512, 512-kilobit CMOS Flash memory
-U4: UMC UM62256AM-70LLT, 256-kilobit CMOS Static RAM
+- U2: Atmel AT89LV51, 8-bit CMOS microcontroller
+- U3: Atmel AT29LV512, 512-kilobit CMOS Flash memory
+- U4: UMC UM62256AM-70LLT, 256-kilobit CMOS Static RAM
 
 The other components are:
 
