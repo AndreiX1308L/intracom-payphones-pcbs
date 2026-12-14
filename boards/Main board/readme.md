@@ -31,6 +31,7 @@ The top side is where almost all the components are, this includes both active a
 
 ### Various other active components are also present on the board, many from Phillips (now Nexperia), such as:
 
+- U502: TI TLC27L2AI, Dual OP-AMP
 - U600, U601: ST LM246, Quad OP-AMP (2 present on the board)
 - U701, U552: Harris Semiconductor CA3046M, NPN Transistor Array (2 present on the board)
 - U703: CML FX631, Low-Voltage SPM Detector
