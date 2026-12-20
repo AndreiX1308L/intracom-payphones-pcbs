@@ -46,10 +46,11 @@ The top side is where almost all the components are, this includes both active a
 - U400: HEF40106BT, Hex inverting Schmitt trigger
 - U402: HEF4077BT, Quad 2-input EXCLUSIVE-NOR gate
 - U404: PCF8583, Clock and calendar with 240 x 8-bit RAM
+- U406: PCD3311CT, DTMF/Modem/Musical-tone generator
 - U407: HEF4051BT, 8-channel analog multiplexer/demultiplexer
 - U408, U501: HEF4093BT, Quad 2-input NAND Schmitt trigger (2 present on the board)
 - U409: HEF4082BT, Dual 4-input AND gate
-- U550: PCD3311CT, DTMF/Modem/Musical-tone generator
+- U550: TEA1067T, Telephone transmission circuit with dialler interface
 - U602: 74HC4046AD, PLL with VCO
 - U700: 34017A, Telephone Tone Ringer
 - U702: HEF4060BT, 14-stage ripple-carry binary counter/divider and oscillator
