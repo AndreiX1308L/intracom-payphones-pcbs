@@ -71,17 +71,21 @@ The board features 2 ribbon connectors and 3 pin type connectors.
 4. CON550 -> Handset
 5. CON701 -> Ringer buzzer
 
-### The main board features 2 ribbon connectors, both are female.
 
-1. The connector for the SAM board is a 2x7 female IDC connector.
-2. The connector for the keypad board is a 2x13 female IDC connector
+The connector for the SAM board is a 2x7 female IDC connector.
+
+The connector for the keypad board is a 2x13 female IDC connector
 
 # Jumpers and switches
 
 The board features around 13 jumpers and 2 switches.
 
-SW700 is most likely the ringer volume (though it hasn't been confirmed yet).
-SW400 is the service menu switch. In the open position, with jumper J403 open, the phone prompts to enter the service code.
+### Switches
+
+- SW700 is most likely the ringer volume (though it hasn't been confirmed yet).
+- SW400 is the service menu switch. In the open position, with jumper J403 open, the phone prompts to enter the service code.
+
+### Jumpers
 
 - J403, near the service reed switch, bridges the reed switch so that the phone never enters the service menu
 - J501 is responsible of charging the RTC capacitor (C509), without the jumper in place the phone behaves weirdly and doesn't operate
